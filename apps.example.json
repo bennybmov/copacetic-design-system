@@ -1,0 +1,13 @@
+{
+  "$comment": "Copy to local/apps.json and list the apps that use the design system. Paths are relative to the folder two levels above this repo (set APPS_ROOT to change that). sync: false tracks an app without changing it.",
+  "apps": [
+    {
+      "id": "my-app",
+      "name": "My Next.js app",
+      "path": "projects/my-app",
+      "css": "public/design-system/design-system.css",
+      "react": "components/design-system",
+      "sync": true
+    }
+  ]
+}

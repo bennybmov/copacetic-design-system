@@ -1,0 +1,89 @@
+/*
+  Tokens: the only place to retheme the design system.
+  The palette is GOV.UK's, shifted slightly: a softer ink, a deeper brand blue,
+  cooler greys and a warmer focus yellow. Keep contrast at WCAG AA or better
+  when changing any colour (ink on white, white on brand, link on white).
+  Every token uses the --cds- prefix (Copacetic design system).
+*/
+:root {
+  /* Ink and surfaces */
+  --cds-colour-ink: #1a1f24;
+  --cds-colour-ink-secondary: #545b64;
+  --cds-colour-white: #ffffff;
+  --cds-colour-surface: #f5f7f9;
+  --cds-colour-line: #d9dde2;
+  --cds-colour-line-strong: #6b737c;
+
+  /* Brand and links */
+  --cds-colour-brand: #1b5fae;
+  --cds-colour-brand-hover: #144a88;
+  --cds-colour-brand-tint: #e8f0fa;
+  --cds-colour-link: #1b5fae;
+  --cds-colour-link-hover: #0f3866;
+  --cds-colour-link-visited: #1b5fae;
+
+  /* Focus */
+  --cds-colour-focus: #ffcc33;
+  --cds-colour-focus-text: #1a1f24;
+
+  /* Status: each has a strong colour, a hover and a tint for tags and banners */
+  --cds-colour-success: #1e7a46;
+  --cds-colour-success-hover: #165c35;
+  --cds-colour-success-tint: #e6f4ec;
+  --cds-colour-error: #c0392b;
+  --cds-colour-error-hover: #962d22;
+  --cds-colour-error-tint: #fbeaea;
+  --cds-colour-warning: #7a5a00;
+  --cds-colour-warning-accent: #e0a800;
+  --cds-colour-warning-tint: #fff4d1;
+  --cds-colour-neutral: #5c6670;
+  --cds-colour-neutral-tint: #eef0f2;
+
+  /* Type */
+  --cds-font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --cds-font-size-s: 0.875rem;
+  --cds-font-size-m: 1rem;
+  --cds-font-size-l: 1.25rem;
+  --cds-font-size-xl: 1.75rem;
+  --cds-line-height: 1.4;
+  --cds-line-height-s: 20px;
+  --cds-line-height-m: 24px;
+  --cds-line-height-l: 28px;
+  --cds-line-height-xl: 36px;
+  --cds-font-weight-regular: 400;
+  --cds-font-weight-bold: 700;
+
+  /* Space, on an 8px baseline */
+  --cds-baseline: 8px;
+  --cds-space-1: 4px;
+  --cds-space-2: 8px;
+  --cds-space-3: 16px;
+  --cds-space-4: 24px;
+  --cds-space-5: 32px;
+  --cds-space-6: 48px;
+
+  /* Layout */
+  --cds-page-width: 1240px;
+  --cds-columns: 12;
+  --cds-gutter: 24px;
+
+  /* Density: operational screens (tables, record facts) run compact.
+     Raise these to make every list and record roomier at once. */
+  --cds-cell-padding-y: 8px;
+  --cds-cell-padding-x: 16px;
+  --cds-cell-font-size: var(--cds-font-size-s);
+  --cds-cell-line-height: var(--cds-line-height-s);
+
+  /* Shape, lines and controls */
+  --cds-radius: 6px;
+  --cds-radius-pill: 999px;
+  --cds-line-width: 1px;
+  --cds-line-width-strong: 2px;
+  --cds-control-height: 40px;
+  --cds-tap-target: 44px;
+
+  /* Motion */
+  --cds-motion-fast: 120ms;
+  --cds-motion: 200ms;
+  --cds-easing: cubic-bezier(0.2, 0, 0, 1);
+}

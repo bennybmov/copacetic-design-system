@@ -1,0 +1,165 @@
+<!-- title: User management -->
+<!-- nav: Users -->
+<div class="cds-page-head">
+  <div class="cds-page-head__row">
+    <div class="cds-page-head__titles">
+      <span class="cds-page-head__caption">Settings</span>
+      <h1 class="cds-page-head__title">People and access</h1>
+    </div>
+    <div class="cds-page-head__actions">
+      <a class="govuk-button" href="#invite">Invite people</a>
+    </div>
+  </div>
+</div>
+
+<div class="cds-layout">
+  <nav class="cds-layout__nav" aria-label="Settings">
+    <ul class="cds-subnav">
+      <li><a class="cds-subnav__link" href="#" aria-current="page">Users</a></li>
+      <li><a class="cds-subnav__link" href="#roles">Roles and permissions</a></li>
+      <li><a class="cds-subnav__link" href="#invite">Invitations</a></li>
+      <li><a class="cds-subnav__link" href="#deactivate">Deactivated</a></li>
+    </ul>
+  </nav>
+
+  <div class="cds-layout__main">
+    <div class="cds-record-list">
+      <form class="cds-record-list__tools" role="search">
+        <div class="govuk-form-group cds-record-list__search">
+          <label class="govuk-label govuk-label--s" for="u-q">Search people</label>
+          <input class="govuk-input" id="u-q" type="search" placeholder="Name or email">
+        </div>
+        <div class="govuk-form-group" style="margin-bottom:0">
+          <label class="govuk-label govuk-label--s" for="u-role">Role</label>
+          <select class="govuk-select" id="u-role"><option>All roles</option><option>Admin</option><option>Program officer</option><option>Finance</option><option>Viewer</option></select>
+        </div>
+      </form>
+      <div class="cds-scroll-x">
+        <table class="govuk-table">
+          <thead class="govuk-table__head">
+            <tr class="govuk-table__row">
+              <th class="govuk-table__header" scope="col">Person</th>
+              <th class="govuk-table__header" scope="col">Role</th>
+              <th class="govuk-table__header" scope="col">Status</th>
+              <th class="govuk-table__header" scope="col">Last active</th>
+              <th class="govuk-table__header" scope="col"><span class="govuk-visually-hidden">Actions</span></th>
+            </tr>
+          </thead>
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><div class="cds-user-cell"><span class="cds-avatar cds-avatar--s">AS</span><div><span class="cds-user-cell__name">Alex Sample</span><span class="cds-user-cell__email">alex@example.org</span></div></div></td>
+              <td class="govuk-table__cell">Admin</td>
+              <td class="govuk-table__cell"><strong class="cds-tag cds-tag--done">Active</strong></td>
+              <td class="govuk-table__cell">Today</td>
+              <td class="govuk-table__cell"><a class="govuk-link" href="#">Manage<span class="govuk-visually-hidden"> Alex Sample</span></a></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><div class="cds-user-cell"><span class="cds-avatar cds-avatar--s">RS</span><div><span class="cds-user-cell__name">Robin Sample</span><span class="cds-user-cell__email">robin@example.org</span></div></div></td>
+              <td class="govuk-table__cell">Program officer</td>
+              <td class="govuk-table__cell"><strong class="cds-tag cds-tag--done">Active</strong></td>
+              <td class="govuk-table__cell">Yesterday</td>
+              <td class="govuk-table__cell"><a class="govuk-link" href="#">Manage<span class="govuk-visually-hidden"> Robin Sample</span></a></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><div class="cds-user-cell"><span class="cds-avatar cds-avatar--s">JS</span><div><span class="cds-user-cell__name">Jamie Sample</span><span class="cds-user-cell__email">jamie@example.org</span></div></div></td>
+              <td class="govuk-table__cell">Finance</td>
+              <td class="govuk-table__cell"><strong class="cds-tag cds-tag--waiting">Invited</strong></td>
+              <td class="govuk-table__cell">Never</td>
+              <td class="govuk-table__cell"><a class="govuk-link" href="#">Resend invite<span class="govuk-visually-hidden"> to Jamie Sample</span></a></td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><div class="cds-user-cell"><span class="cds-avatar cds-avatar--s">TS</span><div><span class="cds-user-cell__name">Taylor Sample</span><span class="cds-user-cell__email">taylor@example.org</span></div></div></td>
+              <td class="govuk-table__cell">Viewer</td>
+              <td class="govuk-table__cell"><strong class="cds-tag cds-tag--ended">Deactivated</strong></td>
+              <td class="govuk-table__cell">12 Aug 2026</td>
+              <td class="govuk-table__cell"><a class="govuk-link" href="#">Reactivate<span class="govuk-visually-hidden"> Taylor Sample</span></a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cds-record-list__count">4 people · 3 seats in use</p>
+    </div>
+
+    <div class="ds-frame" id="roles" style="margin-top:var(--cds-space-6)">
+      <span class="ds-frame__label">Screen · Roles and permissions</span>
+      <div class="cds-block__head"><h2 class="cds-block__title">Roles and permissions</h2><a class="govuk-link" href="#">Add a role</a></div>
+      <div class="cds-scroll-x">
+        <table class="cds-matrix">
+          <thead><tr><th scope="col" style="text-align:left">Permission</th><th scope="col">Admin</th><th scope="col">Program officer</th><th scope="col">Finance</th><th scope="col">Viewer</th></tr></thead>
+          <tbody>
+            <tr class="cds-matrix__group"><th colspan="5" scope="colgroup">Awards</th></tr>
+            <tr><th scope="row">View awards</th><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__yes">Yes</td></tr>
+            <tr><th scope="row">Create and edit awards</th><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__no">No</td><td class="cds-matrix__no">No</td></tr>
+            <tr><th scope="row">Approve awards</th><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__no">No</td><td class="cds-matrix__no">No</td><td class="cds-matrix__no">No</td></tr>
+            <tr class="cds-matrix__group"><th colspan="5" scope="colgroup">Payments</th></tr>
+            <tr><th scope="row">Record payments</th><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__no">No</td><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__no">No</td></tr>
+            <tr class="cds-matrix__group"><th colspan="5" scope="colgroup">Administration</th></tr>
+            <tr><th scope="row">Manage people and roles</th><td class="cds-matrix__yes">Yes</td><td class="cds-matrix__no">No</td><td class="cds-matrix__no">No</td><td class="cds-matrix__no">No</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="ds-frame" id="invite">
+      <span class="ds-frame__label">Screen · Invite people</span>
+      <form>
+        <section class="cds-section cds-section--first">
+          <div class="cds-section__label">
+            <h2 class="cds-section__title">Who to invite</h2>
+            <p class="cds-section__help">One email per line. Everyone gets the same role; change it later per person.</p>
+          </div>
+          <div class="cds-section__body">
+            <div class="govuk-form-group">
+              <label class="govuk-label" for="i-emails">Email addresses</label>
+              <textarea class="govuk-textarea" id="i-emails" rows="3">alex@example.org</textarea>
+            </div>
+            <div class="govuk-form-group">
+              <fieldset class="govuk-fieldset">
+                <legend class="govuk-fieldset__legend">Role</legend>
+                <div class="cds-tiles">
+                  <label class="cds-tile"><input class="cds-tile__input" type="radio" name="i-role" checked><span class="cds-tile__body"><span class="cds-tile__title">Program officer</span><span class="cds-tile__help">Creates and runs awards.</span></span></label>
+                  <label class="cds-tile"><input class="cds-tile__input" type="radio" name="i-role"><span class="cds-tile__body"><span class="cds-tile__title">Finance</span><span class="cds-tile__help">Records payments.</span></span></label>
+                  <label class="cds-tile"><input class="cds-tile__input" type="radio" name="i-role"><span class="cds-tile__body"><span class="cds-tile__title">Viewer</span><span class="cds-tile__help">Sees everything, changes nothing.</span></span></label>
+                  <label class="cds-tile"><input class="cds-tile__input" type="radio" name="i-role"><span class="cds-tile__body"><span class="cds-tile__title">Admin</span><span class="cds-tile__help">Everything, including people and roles.</span></span></label>
+                </div>
+              </fieldset>
+            </div>
+            <div class="cds-actions">
+              <button class="govuk-button" type="button">Send invites</button>
+              <a class="govuk-link" href="#">Cancel</a>
+            </div>
+          </div>
+        </section>
+      </form>
+    </div>
+
+    <div class="ds-frame" id="deactivate">
+      <span class="ds-frame__label">Screen · Deactivate a person</span>
+      <div class="cds-page-head">
+        <a class="govuk-back-link" href="#">People and access</a>
+        <div class="cds-page-head__row">
+          <div class="cds-page-head__titles">
+            <span class="cds-page-head__caption">Robin Sample · Program officer</span>
+            <h1 class="cds-page-head__title">Deactivate Robin?</h1>
+          </div>
+        </div>
+      </div>
+      <div class="cds-consequences">
+        <p class="cds-consequences__title">If you deactivate Robin:</p>
+        <ul>
+          <li>Robin can no longer sign in</li>
+          <li>9 open awards need a new owner</li>
+          <li>past activity stays on every record</li>
+        </ul>
+      </div>
+      <div class="govuk-form-group">
+        <label class="govuk-label govuk-label--s" for="d-owner">Move the open awards to</label>
+        <select class="govuk-select" id="d-owner"><option>Alex Sample</option><option>Jamie Sample</option></select>
+      </div>
+      <div class="cds-actions">
+        <button class="govuk-button govuk-button--warning" type="button">Deactivate Robin</button>
+        <a class="govuk-link" href="#">Cancel</a>
+      </div>
+    </div>
+  </div>
+</div>

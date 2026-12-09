@@ -1,0 +1,117 @@
+<!-- title: List view -->
+<!-- nav: List view -->
+<div class="cds-page-head">
+  <div class="cds-page-head__row">
+    <div class="cds-page-head__titles">
+      <span class="cds-page-head__caption">Grantmaking</span>
+      <h1 class="cds-page-head__title">Awards</h1>
+    </div>
+    <div class="cds-page-head__actions">
+      <a class="govuk-link" href="#">Export CSV</a>
+      <a class="govuk-button" href="process.html">New award</a>
+    </div>
+  </div>
+</div>
+
+<ul class="cds-stats">
+  <li><a class="cds-stats__item" href="#"><span class="cds-stats__value">7</span><span class="cds-stats__label">Waiting on you</span></a></li>
+  <li><a class="cds-stats__item" href="#"><span class="cds-stats__value">23</span><span class="cds-stats__label">Active awards</span></a></li>
+  <li><a class="cds-stats__item" href="#"><span class="cds-stats__value">3</span><span class="cds-stats__label">Reports overdue</span></a></li>
+  <li><div class="cds-stats__item"><span class="cds-stats__value">$4.2M</span><span class="cds-stats__label">Committed this year</span></div></li>
+</ul>
+
+<div class="cds-record-list" data-bulk>
+  <form class="cds-record-list__tools" role="search">
+    <div class="govuk-form-group cds-record-list__search">
+      <label class="govuk-label govuk-label--s" for="q">Search awards</label>
+      <input class="govuk-input" id="q" name="q" type="search" placeholder="Organisation, award ID or program">
+    </div>
+    <div class="govuk-form-group" style="margin-bottom:0">
+      <label class="govuk-label govuk-label--s" for="program">Program</label>
+      <select class="govuk-select" id="program" name="program"><option>All programs</option><option>Housing 2027</option><option>Climate resilience</option></select>
+    </div>
+  </form>
+  <fieldset class="cds-record-list__filters" style="margin-bottom:var(--cds-space-3)">
+    <legend class="govuk-visually-hidden">Status</legend>
+    <button class="cds-filter-chip" type="button" aria-pressed="true">All <span class="cds-filter-chip__count">31</span></button>
+    <button class="cds-filter-chip" type="button" aria-pressed="false">Waiting on you <span class="cds-filter-chip__count">7</span></button>
+    <button class="cds-filter-chip" type="button" aria-pressed="false">In progress <span class="cds-filter-chip__count">16</span></button>
+    <button class="cds-filter-chip" type="button" aria-pressed="false">Blocked <span class="cds-filter-chip__count">2</span></button>
+    <button class="cds-filter-chip" type="button" aria-pressed="false">Closed <span class="cds-filter-chip__count">6</span></button>
+  </fieldset>
+
+  <div class="cds-bulkbar" hidden>
+    <span class="cds-bulkbar__count">0 selected</span>
+    <button class="govuk-button govuk-button--secondary" type="button">Reassign</button>
+    <button class="govuk-button govuk-button--secondary" type="button">Send reminder</button>
+  </div>
+
+  <div class="cds-scroll-x">
+    <table class="govuk-table">
+      <thead class="govuk-table__head">
+        <tr class="govuk-table__row">
+          <th class="govuk-table__header cds-record-list__select" scope="col"><input type="checkbox" aria-label="Select all awards"></th>
+          <th class="govuk-table__header" scope="col" aria-sort="ascending"><button class="cds-sort" type="button">Organisation</button></th>
+          <th class="govuk-table__header" scope="col">Status</th>
+          <th class="govuk-table__header" scope="col" aria-sort="none"><button class="cds-sort" type="button">Next step</button></th>
+          <th class="govuk-table__header" scope="col">Owner</th>
+          <th class="govuk-table__header govuk-table__header--numeric" scope="col" aria-sort="none"><button class="cds-sort" type="button">Amount</button></th>
+        </tr>
+      </thead>
+      <tbody class="govuk-table__body">
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell cds-record-list__select"><input type="checkbox" aria-label="Select Sample Youth Arts"></td>
+          <td class="govuk-table__cell"><a class="govuk-link cds-record-list__title" href="record.html">Sample Youth Arts</a><span class="cds-record-list__subtitle">GR-2026-0139 · Arts access</span></td>
+          <td class="govuk-table__cell"><strong class="cds-tag cds-tag--waiting">Waiting on you</strong></td>
+          <td class="govuk-table__cell">Approve budget<span class="cds-record-list__waits"> · 4 days</span></td>
+          <td class="govuk-table__cell">Alex Sample</td>
+          <td class="govuk-table__cell govuk-table__cell--numeric">$85,000</td>
+        </tr>
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell cds-record-list__select"><input type="checkbox" aria-label="Select Sample Food Network"></td>
+          <td class="govuk-table__cell"><a class="govuk-link cds-record-list__title" href="record.html">Sample Food Network</a><span class="cds-record-list__subtitle">GR-2026-0118 · Food security</span></td>
+          <td class="govuk-table__cell"><strong class="cds-tag cds-tag--blocked">Blocked</strong></td>
+          <td class="govuk-table__cell">Missing bank details<span class="cds-record-list__waits"> · 12 days</span></td>
+          <td class="govuk-table__cell">Robin Sample</td>
+          <td class="govuk-table__cell govuk-table__cell--numeric">$40,000</td>
+        </tr>
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell cds-record-list__select"><input type="checkbox" aria-label="Select Sample Land Trust"></td>
+          <td class="govuk-table__cell"><a class="govuk-link cds-record-list__title" href="record.html">Sample Land Trust</a><span class="cds-record-list__subtitle">GR-2026-0142 · Housing 2027</span></td>
+          <td class="govuk-table__cell"><strong class="cds-tag cds-tag--progress">In progress</strong></td>
+          <td class="govuk-table__cell">Interim report due 15 Jan</td>
+          <td class="govuk-table__cell">Alex Sample</td>
+          <td class="govuk-table__cell govuk-table__cell--numeric">$150,000</td>
+        </tr>
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell cds-record-list__select"><input type="checkbox" aria-label="Select Sample Tenant Union"></td>
+          <td class="govuk-table__cell"><a class="govuk-link cds-record-list__title" href="record.html">Sample Tenant Union</a><span class="cds-record-list__subtitle">GR-2026-0101 · Housing 2027</span></td>
+          <td class="govuk-table__cell"><strong class="cds-tag cds-tag--expiring">Expiring</strong></td>
+          <td class="govuk-table__cell">Final report due 31 Dec</td>
+          <td class="govuk-table__cell">Jamie Sample</td>
+          <td class="govuk-table__cell govuk-table__cell--numeric">$60,000</td>
+        </tr>
+        <tr class="govuk-table__row">
+          <td class="govuk-table__cell cds-record-list__select"><input type="checkbox" aria-label="Select Sample Watershed Council"></td>
+          <td class="govuk-table__cell"><a class="govuk-link cds-record-list__title" href="record.html">Sample Watershed Council</a><span class="cds-record-list__subtitle">GR-2025-0087 · Climate resilience</span></td>
+          <td class="govuk-table__cell"><strong class="cds-tag cds-tag--done">Done</strong></td>
+          <td class="govuk-table__cell">Closed out 2 Nov</td>
+          <td class="govuk-table__cell">Robin Sample</td>
+          <td class="govuk-table__cell govuk-table__cell--numeric">$220,000</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="cds-list-foot">
+    <p class="cds-record-list__count">Showing 1 to 5 of 31 awards</p>
+    <nav class="govuk-pagination" aria-label="Pages">
+      <ul class="govuk-pagination__list">
+        <li class="govuk-pagination__item govuk-pagination__item--current"><a class="govuk-link govuk-pagination__link" href="#" aria-current="page">1</a></li>
+        <li class="govuk-pagination__item"><a class="govuk-link govuk-pagination__link" href="#">2</a></li>
+        <li class="govuk-pagination__item"><a class="govuk-link govuk-pagination__link" href="#">3</a></li>
+      </ul>
+      <div class="govuk-pagination__next"><a class="govuk-link govuk-pagination__link" href="#" rel="next"><span class="govuk-pagination__link-title">Next<span class="govuk-visually-hidden"> page</span></span></a></div>
+    </nav>
+  </div>
+</div>

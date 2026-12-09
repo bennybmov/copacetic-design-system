@@ -1,0 +1,177 @@
+<!-- title: Foundations -->
+<!-- nav: Foundations -->
+<div class="cds-page-head">
+  <div class="cds-page-head__row">
+    <div class="cds-page-head__titles">
+      <span class="cds-page-head__caption">Design system</span>
+      <h1 class="cds-page-head__title">Foundations and components</h1>
+    </div>
+    <div class="cds-page-head__actions">
+      <a class="govuk-button govuk-button--secondary" href="list.html">See the templates</a>
+    </div>
+  </div>
+</div>
+
+<section class="cds-section cds-section--first">
+  <div class="cds-section__label">
+    <h2 class="cds-section__title">Screen anatomy</h2>
+    <p class="cds-section__help">Every screen uses the same three parts, in this order.</p>
+  </div>
+  <div class="cds-section__body">
+    <ol class="govuk-list govuk-list--number">
+      <li><strong>Shell header</strong>: org pill and app name, top navigation, signed-in user. <code>.cds-shell-header</code></li>
+      <li><strong>Page head</strong>: caption, title, status tags, primary actions on the right, optional stage chevron or tabs below. <code>.cds-page-head</code></li>
+      <li><strong>Body</strong>: one of four layouts. List (<code>.cds-record-list</code>), record (<code>.cds-grid</code> with <code>.cds-record__main</code> and <code>.cds-record__rail</code>), form sections (<code>.cds-section</code>), or side layout (<code>.cds-layout</code>).</li>
+    </ol>
+    <table class="govuk-table cds-table--compact">
+      <thead class="govuk-table__head"><tr class="govuk-table__row"><th class="govuk-table__header" scope="col">Screen type</th><th class="govuk-table__header" scope="col">Body layout</th><th class="govuk-table__header" scope="col">Primary action sits</th></tr></thead>
+      <tbody class="govuk-table__body">
+        <tr class="govuk-table__row"><td class="govuk-table__cell"><a class="govuk-link" href="list.html">List view</a></td><td class="govuk-table__cell">Record list</td><td class="govuk-table__cell">Page head, right ("New award")</td></tr>
+        <tr class="govuk-table__row"><td class="govuk-table__cell"><a class="govuk-link" href="record.html">Record</a></td><td class="govuk-table__cell">Main column and rail, tabs for related records</td><td class="govuk-table__cell">Page head, right; more in the menu</td></tr>
+        <tr class="govuk-table__row"><td class="govuk-table__cell"><a class="govuk-link" href="process.html">Process</a></td><td class="govuk-table__cell">Side layout with step list, one question group per screen</td><td class="govuk-table__cell">Bottom left ("Save and continue")</td></tr>
+        <tr class="govuk-table__row"><td class="govuk-table__cell"><a class="govuk-link" href="actions.html">Actions</a></td><td class="govuk-table__cell">Form sections, narrow</td><td class="govuk-table__cell">Bottom left, cancel beside it</td></tr>
+        <tr class="govuk-table__row"><td class="govuk-table__cell"><a class="govuk-link" href="users.html">User management</a></td><td class="govuk-table__cell">Side layout with section nav</td><td class="govuk-table__cell">Page head, right ("Invite people")</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="cds-section">
+  <div class="cds-section__label">
+    <h2 class="cds-section__title">Colour</h2>
+    <p class="cds-section__help">GOV.UK's palette, shifted slightly. Change only in <code>src/tokens.css</code>.</p>
+  </div>
+  <div class="cds-section__body">
+    <ul class="ds-swatches">
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-ink)"></div>Ink<code>--cds-colour-ink</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-ink-secondary)"></div>Secondary ink<code>--cds-colour-ink-secondary</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-brand)"></div>Brand<code>--cds-colour-brand</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-brand-tint)"></div>Brand tint<code>--cds-colour-brand-tint</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-focus)"></div>Focus<code>--cds-colour-focus</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-surface)"></div>Surface<code>--cds-colour-surface</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-line)"></div>Line<code>--cds-colour-line</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-success)"></div>Success<code>--cds-colour-success</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-warning-accent)"></div>Warning<code>--cds-colour-warning-accent</code></li>
+      <li class="ds-swatch"><div class="ds-swatch__chip" style="background:var(--cds-colour-error)"></div>Error<code>--cds-colour-error</code></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cds-section">
+  <div class="cds-section__label">
+    <h2 class="cds-section__title">Type</h2>
+    <p class="cds-section__help">System sans. Four sizes; tables and facts use the small size for density.</p>
+  </div>
+  <div class="cds-section__body">
+    <p style="font-size:var(--cds-font-size-xl);line-height:var(--cds-line-height-xl);font-weight:700;margin:0 0 8px">Page title, 28px</p>
+    <p style="font-size:var(--cds-font-size-l);line-height:var(--cds-line-height-l);font-weight:700;margin:0 0 8px">Block title, 20px</p>
+    <p class="govuk-body" style="margin-bottom:8px">Body text, 16px. Used for paragraphs, form labels and table cells on reading screens.</p>
+    <p class="govuk-body-s">Small text, 14px. Used for captions, hints, list cells and record facts.</p>
+  </div>
+</section>
+
+<section class="cds-section">
+  <div class="cds-section__label">
+    <h2 class="cds-section__title">Buttons</h2>
+    <p class="cds-section__help">One primary button per screen. Destructive actions use the warning button, and only on a confirm screen or in the danger zone.</p>
+  </div>
+  <div class="cds-section__body">
+    <div class="cds-actions">
+      <button class="govuk-button" type="button">Save and continue</button>
+      <button class="govuk-button govuk-button--secondary" type="button">Save as draft</button>
+      <button class="govuk-button cds-button--go" type="button">Approve award</button>
+      <button class="govuk-button govuk-button--warning" type="button">Withdraw award</button>
+      <a class="govuk-link" href="#">Cancel</a>
+    </div>
+  </div>
+</section>
+
+<section class="cds-section">
+  <div class="cds-section__label">
+    <h2 class="cds-section__title">Status tags</h2>
+    <p class="cds-section__help">Six meanings only. Map every workflow status to one of them.</p>
+  </div>
+  <div class="cds-section__body">
+    <p class="govuk-body">
+      <strong class="cds-tag cds-tag--waiting">Waiting on you</strong>
+      <strong class="cds-tag cds-tag--progress">In progress</strong>
+      <strong class="cds-tag cds-tag--done">Done</strong>
+      <strong class="cds-tag cds-tag--blocked">Blocked</strong>
+      <strong class="cds-tag cds-tag--expiring">Expiring</strong>
+      <strong class="cds-tag cds-tag--ended">Ended</strong>
+    </p>
+  </div>
+</section>
+
+<section class="cds-section">
+  <div class="cds-section__label">
+    <h2 class="cds-section__title">Messages</h2>
+    <p class="cds-section__help">Shown under the page head after an action, or at the top of a form with errors.</p>
+  </div>
+  <div class="cds-section__body">
+    <div class="moj-alert moj-alert--success" role="region" aria-label="Success">
+      <div class="moj-alert__content">Award GR-2026-0142 approved. The grantee has been told.</div>
+    </div>
+    <div class="moj-alert moj-alert--warning" role="region" aria-label="Warning">
+      <div class="moj-alert__content">The interim report is 6 days overdue.</div>
+    </div>
+    <div class="govuk-error-summary" data-module="govuk-error-summary">
+      <div role="alert">
+        <h2 class="govuk-error-summary__title">There is a problem</h2>
+        <div class="govuk-error-summary__body">
+          <ul class="govuk-list govuk-error-summary__list"><li><a href="#amount">Enter an amount</a></li></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cds-section">
+  <div class="cds-section__label">
+    <h2 class="cds-section__title">Form controls</h2>
+    <p class="cds-section__help">GOV.UK form patterns, laid out on <code>.cds-fields</code> with span classes.</p>
+  </div>
+  <div class="cds-section__body">
+    <div class="cds-fields">
+      <div class="cds-span-6 govuk-form-group">
+        <label class="govuk-label" for="f-name">Organisation name</label>
+        <input class="govuk-input" id="f-name" type="text" value="Sample Land Trust">
+      </div>
+      <div class="cds-span-3 govuk-form-group">
+        <label class="govuk-label" for="f-amount">Amount</label>
+        <div class="govuk-input__wrapper"><div class="govuk-input__prefix" aria-hidden="true">$</div><input class="govuk-input" id="f-amount" type="text" inputmode="numeric" value="150,000"></div>
+      </div>
+      <div class="cds-span-3 govuk-form-group">
+        <label class="govuk-label" for="f-program">Program</label>
+        <select class="govuk-select" id="f-program"><option>Housing 2027</option><option>Climate resilience</option></select>
+      </div>
+      <div class="cds-span-6 govuk-form-group govuk-form-group--error">
+        <label class="govuk-label" for="f-start">Start date</label>
+        <p class="govuk-error-message"><span class="govuk-visually-hidden">Error:</span> Start date must be after the decision date</p>
+        <input class="govuk-input govuk-input--error" id="f-start" type="date">
+      </div>
+      <div class="cds-span-6 govuk-form-group">
+        <fieldset class="govuk-fieldset">
+          <legend class="govuk-fieldset__legend">Payment schedule</legend>
+          <div class="govuk-radios govuk-radios--small govuk-radios--inline">
+            <div class="govuk-radios__item"><input class="govuk-radios__input" id="f-pay-1" name="pay" type="radio" checked><label class="govuk-label govuk-radios__label" for="f-pay-1">Single</label></div>
+            <div class="govuk-radios__item"><input class="govuk-radios__input" id="f-pay-2" name="pay" type="radio"><label class="govuk-label govuk-radios__label" for="f-pay-2">Instalments</label></div>
+          </div>
+        </fieldset>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cds-section">
+  <div class="cds-section__label">
+    <h2 class="cds-section__title">Empty and loading</h2>
+  </div>
+  <div class="cds-section__body">
+    <div class="cds-empty">
+      <h3 class="cds-empty__title">No awards match these filters</h3>
+      <p class="cds-empty__text">Clear a filter or search for an organisation by name.</p>
+      <a class="govuk-button govuk-button--secondary" href="#">Clear filters</a>
+    </div>
+  </div>
+</section>

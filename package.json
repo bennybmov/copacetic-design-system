@@ -1,0 +1,70 @@
+{
+  "name": "copacetic-design-system",
+  "version": "1.0.0",
+  "description": "Copacetic design system: a GOV.UK Frontend fork for operational apps, with compact screen templates (list, record, process, actions, user management) and React components.",
+  "keywords": [
+    "copacetic",
+    "design-system",
+    "govuk-frontend",
+    "moj-frontend",
+    "css",
+    "react",
+    "nextjs",
+    "templates",
+    "admin"
+  ],
+  "license": "MIT",
+  "author": "Copacetic Builds LLC",
+  "homepage": "https://bennybmov.github.io/copacetic-design-system/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bennybmov/copacetic-design-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bennybmov/copacetic-design-system/issues"
+  },
+  "type": "module",
+  "style": "dist/design-system.css",
+  "main": "dist/react/index.js",
+  "types": "dist/react/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/react/index.d.ts",
+      "default": "./dist/react/index.js"
+    },
+    "./design-system.css": "./dist/design-system.css",
+    "./tokens.css": "./src/tokens.css",
+    "./package.json": "./package.json"
+  },
+  "sideEffects": [
+    "*.css"
+  ],
+  "files": [
+    "dist",
+    "src",
+    "react",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md",
+    "CHANGELOG.md"
+  ],
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs && tsc -p tsconfig.json && node scripts/fix-esm.mjs",
+    "status": "node scripts/sync.mjs status",
+    "sync": "npm run build && node scripts/sync.mjs sync",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,109 @@
+<!-- title: Process -->
+<!-- nav: Process -->
+<p class="ds-note">A process is a guided flow with three screens: a question step (repeat per step), check your answers, and confirmation. The step list stays on the left; one group of questions per screen; the primary button is always bottom left.</p>
+
+<div class="ds-frame">
+  <span class="ds-frame__label">Screen 1 · Question step</span>
+  <div class="cds-page-head">
+    <a class="govuk-back-link" href="#">Back</a>
+    <div class="cds-page-head__row">
+      <div class="cds-page-head__titles">
+        <span class="cds-page-head__caption">New award · Step 2 of 4</span>
+        <h1 class="cds-page-head__title">Amount and payments</h1>
+      </div>
+      <div class="cds-page-head__actions">
+        <a class="govuk-link" href="#">Save and come back later</a>
+      </div>
+    </div>
+  </div>
+  <div class="cds-layout">
+    <nav class="cds-layout__nav" aria-label="Steps">
+      <ol class="cds-steps">
+        <li class="cds-steps__item cds-steps__item--done"><a class="cds-steps__link" href="#">Organisation</a></li>
+        <li class="cds-steps__item cds-steps__item--current" aria-current="step">Amount and payments</li>
+        <li class="cds-steps__item">Purpose and outcomes</li>
+        <li class="cds-steps__item">Check and submit</li>
+      </ol>
+    </nav>
+    <form class="cds-layout__main cds-layout__main--narrow">
+      <div class="govuk-form-group">
+        <label class="govuk-label govuk-label--s" for="p-amount">Total award amount</label>
+        <div class="govuk-hint" id="p-amount-hint">Housing 2027 awards range from $25,000 to $250,000.</div>
+        <div class="govuk-input__wrapper"><div class="govuk-input__prefix" aria-hidden="true">$</div><input class="govuk-input govuk-input--width-10" id="p-amount" aria-describedby="p-amount-hint" type="text" inputmode="numeric" value="150,000"></div>
+      </div>
+      <div class="govuk-form-group">
+        <fieldset class="govuk-fieldset">
+          <legend class="govuk-fieldset__legend govuk-fieldset__legend--s">How will it be paid?</legend>
+          <div class="cds-tiles">
+            <label class="cds-tile"><input class="cds-tile__input" type="radio" name="p-pay"><span class="cds-tile__body"><span class="cds-tile__title">In one payment</span><span class="cds-tile__help">Paid once the agreement is signed.</span></span></label>
+            <label class="cds-tile"><input class="cds-tile__input" type="radio" name="p-pay" checked><span class="cds-tile__body"><span class="cds-tile__title">In instalments</span><span class="cds-tile__help">Each later payment waits on a report.</span></span></label>
+          </div>
+        </fieldset>
+      </div>
+      <div class="govuk-form-group">
+        <label class="govuk-label govuk-label--s" for="p-count">Number of instalments</label>
+        <select class="govuk-select" id="p-count"><option>2</option><option>3</option><option>4</option></select>
+      </div>
+      <div class="cds-actions">
+        <button class="govuk-button" type="button">Save and continue</button>
+        <a class="govuk-link" href="#">Cancel</a>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="ds-frame">
+  <span class="ds-frame__label">Screen 2 · Check your answers</span>
+  <div class="cds-page-head">
+    <a class="govuk-back-link" href="#">Back</a>
+    <div class="cds-page-head__row">
+      <div class="cds-page-head__titles">
+        <span class="cds-page-head__caption">New award · Step 4 of 4</span>
+        <h1 class="cds-page-head__title">Check and submit</h1>
+      </div>
+    </div>
+  </div>
+  <div class="cds-layout">
+    <nav class="cds-layout__nav" aria-label="Steps">
+      <ol class="cds-steps">
+        <li class="cds-steps__item cds-steps__item--done"><a class="cds-steps__link" href="#">Organisation</a></li>
+        <li class="cds-steps__item cds-steps__item--done"><a class="cds-steps__link" href="#">Amount and payments</a></li>
+        <li class="cds-steps__item cds-steps__item--done"><a class="cds-steps__link" href="#">Purpose and outcomes</a></li>
+        <li class="cds-steps__item cds-steps__item--current" aria-current="step">Check and submit</li>
+      </ol>
+    </nav>
+    <div class="cds-layout__main">
+      <h2 class="govuk-heading-s">Amount and payments</h2>
+      <dl class="govuk-summary-list cds-summary">
+        <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Total amount</dt><dd class="govuk-summary-list__value">$150,000</dd><dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change<span class="govuk-visually-hidden"> total amount</span></a></dd></div>
+        <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Payments</dt><dd class="govuk-summary-list__value">2 instalments of $75,000</dd><dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change<span class="govuk-visually-hidden"> payments</span></a></dd></div>
+      </dl>
+      <h2 class="govuk-heading-s">Purpose and outcomes</h2>
+      <dl class="govuk-summary-list cds-summary">
+        <div class="govuk-summary-list__row"><dt class="govuk-summary-list__key">Purpose</dt><dd class="govuk-summary-list__value">Acquire and steward 40 permanently affordable homes.</dd><dd class="govuk-summary-list__actions"><a class="govuk-link" href="#">Change<span class="govuk-visually-hidden"> purpose</span></a></dd></div>
+      </dl>
+      <div class="cds-actions">
+        <button class="govuk-button" type="button">Submit for approval</button>
+        <p class="cds-actions__note">Robin Sample will be asked to approve it.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="ds-frame">
+  <span class="ds-frame__label">Screen 3 · Confirmation</span>
+  <div class="cds-layout">
+    <div class="cds-layout__main cds-layout__main--narrow" style="grid-column: 1 / span 8">
+      <div class="govuk-panel govuk-panel--confirmation">
+        <h1 class="govuk-panel__title">Award submitted</h1>
+        <div class="govuk-panel__body">Reference<br><strong class="cds-confirmation__reference">GR-2026-0142</strong></div>
+      </div>
+      <h2 class="govuk-heading-m">What happens next</h2>
+      <p class="govuk-body">Robin Sample will review it. You will get an email when it is approved or sent back.</p>
+      <div class="cds-confirmation__actions">
+        <a class="govuk-button" href="record.html">View the award</a>
+        <a class="govuk-link" href="list.html">Back to awards</a>
+      </div>
+    </div>
+  </div>
+</div>

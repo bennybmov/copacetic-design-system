@@ -1,0 +1,123 @@
+<!-- title: Actions -->
+<!-- nav: Actions -->
+<p class="ds-note">An action is one task on one record. It opens as its own screen, not a modal: a task form, a confirm screen for anything hard to undo, and the danger zone where destructive actions live. After any action, return to the record with a message under the page head.</p>
+
+<div class="ds-frame">
+  <span class="ds-frame__label">Screen 1 · Task form</span>
+  <div class="cds-page-head">
+    <a class="govuk-back-link" href="record.html">Sample Land Trust</a>
+    <div class="cds-page-head__row">
+      <div class="cds-page-head__titles">
+        <span class="cds-page-head__caption">Award GR-2026-0142</span>
+        <h1 class="cds-page-head__title">Record a payment</h1>
+      </div>
+    </div>
+  </div>
+  <form>
+    <section class="cds-section cds-section--first">
+      <div class="cds-section__label">
+        <h2 class="cds-section__title">Payment</h2>
+        <p class="cds-section__help">Instalment 2 of 2. $75,000 left to pay.</p>
+      </div>
+      <div class="cds-section__body">
+        <div class="cds-fields">
+          <div class="cds-span-4 govuk-form-group">
+            <label class="govuk-label" for="a-amount">Amount</label>
+            <div class="govuk-input__wrapper"><div class="govuk-input__prefix" aria-hidden="true">$</div><input class="govuk-input" id="a-amount" type="text" inputmode="numeric" value="75,000"></div>
+          </div>
+          <div class="cds-span-4 govuk-form-group">
+            <label class="govuk-label" for="a-date">Date paid</label>
+            <input class="govuk-input" id="a-date" type="date">
+          </div>
+          <div class="cds-span-4 govuk-form-group">
+            <label class="govuk-label" for="a-method">Method</label>
+            <select class="govuk-select" id="a-method"><option>ACH</option><option>Wire</option><option>Check</option></select>
+          </div>
+          <div class="cds-span-8 govuk-form-group">
+            <label class="govuk-label" for="a-note">Note <span class="govuk-hint" style="display:inline">(optional)</span></label>
+            <textarea class="govuk-textarea" id="a-note" rows="3"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="cds-section cds-section--actions">
+      <div class="cds-section__label"></div>
+      <div class="cds-section__body">
+        <div class="cds-actions">
+          <button class="govuk-button" type="button">Record payment</button>
+          <a class="govuk-link" href="record.html">Cancel</a>
+        </div>
+      </div>
+    </section>
+  </form>
+</div>
+
+<div class="ds-frame" id="withdraw">
+  <span class="ds-frame__label">Screen 2 · Confirm a destructive action</span>
+  <div class="cds-page-head">
+    <a class="govuk-back-link" href="record.html">Sample Land Trust</a>
+    <div class="cds-page-head__row">
+      <div class="cds-page-head__titles">
+        <span class="cds-page-head__caption">Award GR-2026-0142</span>
+        <h1 class="cds-page-head__title">Withdraw this award?</h1>
+      </div>
+    </div>
+  </div>
+  <form class="cds-layout">
+    <div class="cds-layout__main cds-layout__main--narrow" style="grid-column: 1 / span 7">
+      <div class="cds-consequences cds-consequences--danger">
+        <p class="cds-consequences__title">If you withdraw it:</p>
+        <ul>
+          <li>the scheduled $75,000 payment is cancelled</li>
+          <li>the grantee loses access to the award in the portal</li>
+          <li>the award moves to Closed and cannot be reopened</li>
+        </ul>
+      </div>
+      <div class="govuk-form-group">
+        <label class="govuk-label govuk-label--s" for="w-reason">Reason</label>
+        <div class="govuk-hint" id="w-reason-hint">The grantee sees this in their notice.</div>
+        <textarea class="govuk-textarea" id="w-reason" aria-describedby="w-reason-hint" rows="3"></textarea>
+      </div>
+      <div class="cds-actions">
+        <button class="govuk-button govuk-button--warning" type="button">Withdraw award</button>
+        <a class="govuk-link" href="record.html">Keep the award</a>
+      </div>
+    </div>
+  </form>
+</div>
+
+<div class="ds-frame">
+  <span class="ds-frame__label">Screen 3 · Back on the record, with a message</span>
+  <div class="cds-page-head">
+    <div class="cds-page-head__row">
+      <div class="cds-page-head__titles">
+        <span class="cds-page-head__caption">Award GR-2026-0142 · Housing 2027</span>
+        <h1 class="cds-page-head__title">Sample Land Trust</h1>
+        <div class="cds-page-head__tags"><strong class="cds-tag cds-tag--done">Paid in full</strong></div>
+      </div>
+    </div>
+  </div>
+  <div class="moj-alert moj-alert--success" role="region" aria-label="Success">
+    <div class="moj-alert__content">Payment of $75,000 recorded. The award is now paid in full.</div>
+  </div>
+</div>
+
+<div class="ds-frame">
+  <span class="ds-frame__label">Pattern · Danger zone (bottom of a record's settings)</span>
+  <div class="cds-danger">
+    <div class="cds-danger__item">
+      <div>
+        <h2 class="cds-danger__title">Withdraw award</h2>
+        <p class="cds-danger__text">Cancels future payments and closes the award for good.</p>
+      </div>
+      <a class="govuk-button govuk-button--warning" href="#withdraw">Withdraw award</a>
+    </div>
+    <div class="cds-danger__item">
+      <div>
+        <h2 class="cds-danger__title">Delete draft</h2>
+        <p class="cds-danger__text">Only drafts that were never submitted can be deleted.</p>
+      </div>
+      <button class="govuk-button govuk-button--warning" type="button" disabled aria-disabled="true">Delete draft</button>
+    </div>
+  </div>
+</div>
